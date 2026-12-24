@@ -6,20 +6,20 @@
 
 ```bash
 cd seedkeytrace
-python -m pip install -e .
+python -m pip install "seedkeytrace @ git+https://github.com/xuange-hu/seedkeytrace@v1"
 python -m seedkeytrace --pairs config/pairs.json
 python -m seedkeytrace --pairs config/pairs.json --format json
 python -m seedkeytrace --pairs config/pairs.json --fail-on high
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 seedkeytrace report
   scanned   : 3
   findings  : 1
-  [high      ] SK001 xor constant recovered
-             evidence: xor=0xA5 (matches 3/3 pairs)
+  [high    ] SK001 pairs.json:0 xor constant recovered
+             evidence: xor=0xA5A5 (matches 3/3 pairs)
 ```
 
 ## 规则表
