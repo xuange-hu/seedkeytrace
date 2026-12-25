@@ -1,5 +1,8 @@
 # seedkeytrace
 
+
+[![ci](https://github.com/xuange-hu/seedkeytrace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/seedkeytrace/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/seedkeytrace/releases/tag/v1)
+
 **抓到一组 UDS 27 服务的 seed→key 对，不知道 ECU 用哪种算法？seedkeytrace 静态拟合 XOR / 加法 / 移位 / 位反转 / CRC 家族，给出候选算法与逐对验证结果。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
